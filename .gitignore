@@ -1,16 +1,36 @@
-# Compiled class file
-*.class
+# Environment & secrets
+.env
+.env.local
+.env.*.local
 
-# Log file
+# Python / Backend
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
 *.log
 
-# BlueJ files
-*.ctxt
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
 
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
+# Local SQLite fallback database
+*.db
+*.sqlite
+*.sqlite3
+database/local_fallback.db
 
-# Package Files #
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Java / Judge0 artifacts
+*.class
 *.jar
 *.war
 *.nar
@@ -18,7 +38,5 @@
 *.zip
 *.tar.gz
 *.rar
-
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
